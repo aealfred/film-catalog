@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Film Catalog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="film-catalog.css">
+</head>
+<body class="film-site">
+
+  <header class="site-header">
+    <p class="site-eyebrow">Catalog</p>
+    <h1>Film Catalog</h1>
+    <p class="site-tagline">
+      A list of the greatest thriller, sci&#8209;fi, drama, and mysteries of the century.
+    </p>
+  </header>
+
+  <section class="filter-controls" aria-label="Filters">
+    <div class="field field-search">
+      <label for="search-input">Search</label>
+      <input id="search-input" type="search" placeholder="Title or director&hellip;" oninput="filterFilms()">
+    </div>
+
+    <div class="field">
+      <label for="genre-filter">Genre</label>
+      <select id="genre-filter" onchange="filterFilms()">
+        <option value="All">All</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="director-filter">Director</label>
+      <select id="director-filter" onchange="filterFilms()">
+        <option value="All">All</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="rating-filter">Rating</label>
+      <select id="rating-filter" onchange="filterFilms()">
+        <option value="All">All</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="sort-select">Sort</label>
+      <select id="sort-select" onchange="filterFilms()">
+        <option value="id">Catalog #</option>
+        <option value="title">Title, A&ndash;Z</option>
+        <option value="year-desc">Year, newest</option>
+        <option value="year-asc">Year, oldest</option>
+        <option value="director">Director</option>
+      </select>
+    </div>
+  </section>
+
+  <p id="result-count" class="result-count"></p>
+  <div id="catalog-container"></div>
+
+  <script src="film-catalog.js"></script>
+</body>
+</html>
