@@ -1,0 +1,351 @@
+[
+  {
+    "film": 1,
+    "name": "Inception",
+    "director": "Christopher Nolan",
+    "genre": ["Sci-Fi", "Action"],
+    "year": "2010",
+    "rating": "PG-13",
+    "runtime": "2h 28m",
+    "images": [
+      "Snap%20Project%20Images/Inception(1).jpg",
+      "Snap%20Project%20Images/Inception(2).jpg",
+      "Snap%20Project%20Images/Inception(3).jpg"
+    ]
+  },
+  {
+    "film": 2,
+    "name": "Aeon Flux",
+    "director": "Karyn Kusama",
+    "genre": ["Sci-Fi", "Action"],
+    "year": "2005",
+    "rating": "R",
+    "runtime": "1h 33m",
+    "images": [
+      "Snap%20Project%20Images/AeonFlux(1).jpg",
+      "Snap%20Project%20Images/AeonFlux(2).jpg",
+      "Snap%20Project%20Images/AeonFlux(3).jpg"
+    ]
+  },
+  {
+    "film": 3,
+    "name": "Prisoners",
+    "director": "Denis Villenueve",
+    "genre": ["Crime", "Thriller"],
+    "year": "2013",
+    "rating": "R",
+    "runtime": "2h 33m",
+    "images": [
+      "Snap%20Project%20Images/Prisoners(1).jpg",
+      "Snap%20Project%20Images/Prisoners(2).jpg",
+      "Snap%20Project%20Images/Prisoners(3).jpg"
+    ]
+  },
+  {
+    "film": 4,
+    "name": "The Girl With The Dragon Tattoo",
+    "director": "David Fincher",
+    "genre": ["Crime", "Thriller"],
+    "year": "2013",
+    "rating": "R",
+    "runtime": "2h 38m",
+    "images": [
+      "Snap%20Project%20Images/GirlWithTheDragonTattoo(1).jpg",
+      "Snap%20Project%20Images/GirlWithTheDragonTattoo(2).jpg"
+    ]
+  },
+  {
+    "film": 5,
+    "name": "Blade Runner 2049",
+    "director": "Denis Villenueve",
+    "genre": ["Sci-Fi", "Action"],
+    "year": "2017",
+    "rating": "R",
+    "runtime": "2h 43m",
+    "images": [
+      "Snap%20Project%20Images/BladeRunner2049(1).jpg",
+      "Snap%20Project%20Images/BladeRunner2049(2).jpg",
+      "Snap%20Project%20Images/BladeRunner2049(3).jpg"
+    ]
+  },
+  {
+    "film": 6,
+    "name": "Memento",
+    "director": "Christopher Nolan",
+    "genre": ["Crime", "Thriller"],
+    "year": "2000",
+    "rating": "R",
+    "runtime": "1h 53m",
+    "images": [
+      "Snap%20Project%20Images/Memento(1).jpg",
+      "Snap%20Project%20Images/Memento(2).jpg",
+      "Snap%20Project%20Images/Memento(3).jpg"
+    ]
+  },
+  {
+    "film": 7,
+    "name": "The Social Network",
+    "director": "David Fincher",
+    "genre": ["Drama", "History"],
+    "year": "2010",
+    "rating": "PG-13",
+    "runtime": "2h",
+    "images": [
+      "Snap%20Project%20Images/TheSocialNetwork(1).jpg",
+      "Snap%20Project%20Images/TheSocialNetwork(2).jpg",
+      "Snap%20Project%20Images/TheSocialNetwork(3).jpg"
+    ]
+  },
+  {
+    "film": 8,
+    "name": "Gone Girl",
+    "director": "David Fincher",
+    "genre": ["Thriller", "Mystery"],
+    "year": "2014",
+    "rating": "R",
+    "runtime": "2h 29m",
+    "images": [
+      "Snap%20Project%20Images/GoneGirl(1).jpg",
+      "Snap%20Project%20Images/GoneGirl(2).jpg",
+      "Snap%20Project%20Images/GoneGirl(3).jpg"
+    ]
+  },
+  {
+    "film": 9,
+    "name": "Tenet",
+    "director": "Christopher Nolan",
+    "genre": ["Sci-Fi", "Action"],
+    "year": "2020",
+    "rating": "PG-13",
+    "runtime": "2h 30m",
+    "images": [
+      "Snap%20Project%20Images/Tenet(1).jpg",
+      "Snap%20Project%20Images/Tenet(2).jpg",
+      "Snap%20Project%20Images/Tenet(3).jpg"
+    ]
+  },
+  {
+    "film": 10,
+    "name": "Mulholland Drive",
+    "director": "David Lynch",
+    "genre": ["Mystery", "Thriller"],
+    "year": "2001",
+    "rating": "R",
+    "runtime": "2h 27m",
+    "images": [
+      "Snap%20Project%20Images/MulhollandDrive(1).jpg",
+      "Snap%20Project%20Images/MulhollandDrive(2).jpg",
+      "Snap%20Project%20Images/MulhollandDrive(3).jpg"
+    ]
+  },
+  {
+    "film": 11,
+    "name": "The Prestige",
+    "director": "Christopher Nolan",
+    "genre": ["Sci-Fi", "Thriller"],
+    "year": "2006",
+    "rating": "R",
+    "runtime": "2h 10m",
+    "images": [
+      "Snap%20Project%20Images/ThePrestige(1).jpg",
+      "Snap%20Project%20Images/ThePrestige(2).jpg",
+      "Snap%20Project%20Images/ThePrestige(3).jpg"
+    ]
+  },
+  {
+    "film": 12,
+    "name": "Arrival",
+    "director": "Denis Villenueve",
+    "genre": ["Sci-Fi", "Thriller"],
+    "year": "2016",
+    "rating": "PG-13",
+    "runtime": "1h 56m",
+    "images": [
+      "Snap%20Project%20Images/Arrival(1).jpg",
+      "Snap%20Project%20Images/Arrival(2).jpg",
+      "Snap%20Project%20Images/Arrival(3).jpg"
+    ]
+  },
+  {
+    "film": 13,
+    "name": "Minority Report",
+    "director": "Steven Spielberg",
+    "genre": ["Sci-Fi", "Action"],
+    "year": "2002",
+    "rating": "PG-13",
+    "runtime": "2h 25m",
+    "images": [
+      "Snap%20Project%20Images/MinorityReport(1).jpg",
+      "Snap%20Project%20Images/MinorityReport(2).jpg",
+      "Snap%20Project%20Images/MinorityReport(3).jpg"
+    ]
+  },
+  {
+    "film": 14,
+    "name": "Children of Men",
+    "director": "Alfonso Cuaron",
+    "genre": ["Action", "Thriller"],
+    "year": "2006",
+    "rating": "R",
+    "runtime": "1h 49m",
+    "images": [
+      "Snap%20Project%20Images/ChildrenOfMen(1).jpg",
+      "Snap%20Project%20Images/ChildrenOfMen(2).jpg",
+      "Snap%20Project%20Images/ChildrenOfMen(3).jpg"
+    ]
+  },
+  {
+    "film": 15,
+    "name": "Ex Machina",
+    "director": "Alex Garland",
+    "genre": ["Sci-Fi", "Thriller"],
+    "year": "2014",
+    "rating": "R",
+    "runtime": "1h 48m",
+    "images": [
+      "Snap%20Project%20Images/ExMachina(1).jpg",
+      "Snap%20Project%20Images/ExMachina(2).jpg",
+      "Snap%20Project%20Images/ExMachina(3).jpg"
+    ]
+  },
+  {
+    "film": 16,
+    "name": "Primer",
+    "director": "Shane Carruth",
+    "genre": ["Sci-Fi", "Thriller"],
+    "year": "2004",
+    "rating": "PG-13",
+    "runtime": "1h 17m",
+    "images": [
+      "Snap%20Project%20Images/Primer(1).jpg",
+      "Snap%20Project%20Images/Primer(2).jpg",
+      "Snap%20Project%20Images/Primer(3).jpg"
+    ]
+  },
+  {
+    "film": 17,
+    "name": "A.I",
+    "director": "Steven Spielberg",
+    "genre": ["Sci-Fi", "Adventure"],
+    "year": "2001",
+    "rating": "PG-13",
+    "runtime": "2h 20m",
+    "images": [
+      "Snap%20Project%20Images/AI(1).jpg",
+      "Snap%20Project%20Images/AI(2).jpg",
+      "Snap%20Project%20Images/AI(3).jpg"
+    ]
+  },
+  {
+    "film": 18,
+    "name": "Interstellar",
+    "director": "Christopher Nolan",
+    "genre": ["Sci-Fi", "Adventure"],
+    "year": "2014",
+    "rating": "PG-13",
+    "runtime": "2h 49m",
+    "images": [
+      "Snap%20Project%20Images/Interstellar(1).jpg",
+      "Snap%20Project%20Images/Interstellar(2).jpg",
+      "Snap%20Project%20Images/Interstellar(3).jpg"
+    ]
+  },
+  {
+    "film": 19,
+    "name": "Primer",
+    "director": "Shane Carruth",
+    "genre": ["Sci-Fi", "Thriller"],
+    "year": "2004",
+    "rating": "PG-13",
+    "runtime": "1h 17m",
+    "images": [
+      "Snap%20Project%20Images/Primer(1).jpg",
+      "Snap%20Project%20Images/Primer(2).jpg",
+      "Snap%20Project%20Images/Primer(3).jpg"
+    ]
+  },
+  {
+    "film": 20,
+    "name": "Enemy",
+    "director": "Denis Villenueve",
+    "genre": ["Thriller", "Mystery"],
+    "year": "2013",
+    "rating": "R",
+    "runtime": "1h 31m",
+    "images": [
+      "Snap%20Project%20Images/Enemy(1).jpg",
+      "Snap%20Project%20Images/Enemy(2).jpg",
+      "Snap%20Project%20Images/Enemy(3).jpg"
+    ]
+  },
+  {
+    "film": 21,
+    "name": "Zodiac",
+    "director": "David Fincher",
+    "genre": ["Crime", "Thriller"],
+    "year": "2007",
+    "rating": "R",
+    "runtime": "2h 37m",
+    "images": [
+      "Snap%20Project%20Images/Zodiac(1).jpg",
+      "Snap%20Project%20Images/Zodiac(2).jpg",
+      "Snap%20Project%20Images/Zodiac(3).jpg"
+    ]
+  },
+  {
+    "film": 22,
+    "name": "Looper",
+    "director": "Rian Johnson",
+    "genre": ["Sci-Fi", "Action"],
+    "year": "2012",
+    "rating": "R",
+    "runtime": "1h 59m",
+    "images": [
+      "Snap%20Project%20Images/Looper(1).jpg",
+      "Snap%20Project%20Images/Looper(2).jpg",
+      "Snap%20Project%20Images/Looper(3).jpg"
+    ]
+  },
+  {
+    "film": 23,
+    "name": "Vanilla Sky",
+    "director": "Cameron Crowe",
+    "genre": ["Sci-Fi", "Thriller"],
+    "year": "2001",
+    "rating": "R",
+    "runtime": "2h 21m",
+    "images": [
+      "Snap%20Project%20Images/VanillaSky(1).jpg",
+      "Snap%20Project%20Images/VanillaSky(2).jpg",
+      "Snap%20Project%20Images/VanillaSky(3).jpg"
+    ]
+  },
+  {
+    "film": 24,
+    "name": "Donnie Darko",
+    "director": "Richard Kelly",
+    "genre": ["Sci-Fi", "Thriller"],
+    "year": "2001",
+    "rating": "R",
+    "runtime": "1h 53m",
+    "images": [
+      "Snap%20Project%20Images/DonnieDarko(1).jpg",
+      "Snap%20Project%20Images/DonnieDarko(2).jpg",
+      "Snap%20Project%20Images/DonnieDarko(3).jpg"
+    ]
+  },
+  {
+    "film": 25,
+    "name": "Elysium",
+    "director": "Neil Blomkamp",
+    "genre": ["Sci-Fi", "Action"],
+    "year": "2004",
+    "rating": "PG-13",
+    "runtime": "1h 17m",
+    "images": [
+      "Snap%20Project%20Images/Elysium(1).jpg",
+      "Snap%20Project%20Images/Elysium(2).jpg",
+      "Snap%20Project%20Images/Elysium(3).jpg"
+    ]
+  }
+]
